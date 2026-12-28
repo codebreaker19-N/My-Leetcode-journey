@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0164-maximum-gap](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0164-maximum-gap) |
 | [0354-russian-doll-envelopes](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0354-russian-doll-envelopes) |
+| [0414-third-maximum-number](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0451-sort-characters-by-frequency) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0334-increasing-triplet-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0354-russian-doll-envelopes) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0373-find-k-pairs-with-smallest-sums) |
+| [0414-third-maximum-number](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0417-pacific-atlantic-water-flow) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |

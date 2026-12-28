@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0128-longest-consecutive-sequence) |
 | [0208-implement-trie-prefix-tree](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0208-implement-trie-prefix-tree) |
+| [0217-contains-duplicate](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0219-contains-duplicate-ii) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0164-maximum-gap) |
+| [0217-contains-duplicate](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0217-contains-duplicate) |
 | [0354-russian-doll-envelopes](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0354-russian-doll-envelopes) |
 | [0414-third-maximum-number](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0435-non-overlapping-intervals) |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0213-house-robber-ii) |
+| [0217-contains-duplicate](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0219-contains-duplicate-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/codebreaker19-N/My-Leetcode-journey/tree/master/0322-coin-change) |
